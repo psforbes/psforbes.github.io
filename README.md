@@ -1,3 +1,3 @@
-# Sorting Thoughts
+# Congition Coming True
 
-This is the repository for Peter Forbes's blog Sorting Thoughts, a quiet place to sort out ideas about data, machine learning, and sometimes financial markets. Thanks for visiting!
+This is the repository for Peter Forbes's blog Cognition Coming True. There may be posts about AI governance, applied AI/ML, tech, policy, weather, Chicago, assorted stuff and things. Hope you enjoy!
