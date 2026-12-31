@@ -10,7 +10,7 @@ The song itself has always been a favorite of mine. It was a treat to see if per
 
 Below is an AI generated image, courtesy of Astra 6.3 via ChatGPT. I think this fits too. 
 
-![Astra 6.3 image of the Sleepy Monkey](/images/Homeward_Swing_at_Dawn.png.png)
+![Astra 6.3 image of the Sleepy Monkey](/images/Homeward_Swing_at_Dawn.png)
 
 ### Sleepy Monkey by Widespread Panic
 Source: [Everyday Companion](https://everydaycompanion.com/lyrics/songs/sleepy_monkey.asp)
