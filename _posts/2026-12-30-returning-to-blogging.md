@@ -2,7 +2,7 @@
 layout: post
 title: "Returning to Blogging"
 ---
-#Welcome (again)
+# Welcome (again)
 
 It's been roughly four years since the last post. 
 
