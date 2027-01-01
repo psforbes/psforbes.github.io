@@ -1,5 +1,3 @@
-## Cognition coming true
-
 Hello and welcome. 
 
 This is my resurrected personal blog, dormant for years and maybe maybe maybe active again. 
