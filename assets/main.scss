@@ -60,3 +60,13 @@
 
 .codecell table { width: auto; }
 
+
+// Keep the homepage title available to screen readers without repeating the masthead.
+.home > h1.page-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
