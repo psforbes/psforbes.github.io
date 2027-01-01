@@ -51,7 +51,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /images/sorting_box_for_ideas_MidJourney.png
+      image: /images/thought-taking-flight.png
   - scope:
       path: "index.md"
     values:
