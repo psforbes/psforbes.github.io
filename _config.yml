@@ -7,7 +7,10 @@
 # https://learnxinyminutes.com/docs/yaml/
 
 title: Cognition Coming True
-description: AI governance, applied AI/ML, tech, policy, weather, Chicago, assorted stuff and things
+url: "https://petersforbes.com"
+tagline: Peter Forbes
+description: "Peter Forbes writes about AI governance, applied machine learning, technology policy, Chicago weather, and music."
+author: Peter Forbes
 github_username: psforbes
 
 # Email and twitter are optional:
@@ -24,6 +27,7 @@ google_analytics:
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
   - jekyll-gist
   - jekyll-octicons
   - jekyll-github-metadata
@@ -41,3 +45,31 @@ kramdown:
   auto_ids: true
   hard_wrap: false
   syntax_highlighter: rouge
+
+# Front matter can override these defaults for future posts.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/sorting_box_for_ideas_MidJourney.png
+  - scope:
+      path: "index.md"
+    values:
+      title: Cognition Coming True
+  - scope:
+      path: "about.md"
+    values:
+      description: "Meet Peter Forbes and learn about his work in responsible AI, model governance, quantitative analysis, and risk management in banking."
+  - scope:
+      path: "_posts/2026-12-31-inspiration-for-the-name.md"
+    values:
+      image: /images/Homeward_Swing_at_Dawn.png
+      description: "Peter Forbes traces the name Cognition Coming True to a line in Sleepy Monkey and reflects on years of seeing Widespread Panic live."
+  - scope:
+      path: "_posts/2026-12-30-returning-to-blogging.md"
+    values:
+      description: "After four years away, Peter Forbes returns to blogging with plans to explore responsible AI in banking, human oversight, and personal technology."
+  - scope:
+      path: "_posts/2023-01-02-welcome.md"
+    values:
+      description: "The first post in Peter Forbes’s 2023 blog restart, with a MidJourney illustration of a wooden box for sorting ideas about machine learning."
