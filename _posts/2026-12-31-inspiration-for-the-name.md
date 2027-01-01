@@ -6,8 +6,6 @@ Widespread Panic occupies a special place in my mind. I've consumed hours and ho
 
 The song itself has always been a favorite of mine. It was a treat to see if performed live each time. The lyrics, like so many from WSP, are whimsical but thoughtful at the same time. The "Cognition Coming True" has echoes of our current discourse of AI, what intelligence means, and where we might find it. I think it fits. 
 
-## I'm living my life more aware.
-
 Below is an AI generated image, courtesy of Astra 6.3 via ChatGPT. I think this fits too. 
 
 ![Astra 6.3 image of the Sleepy Monkey](/images/Homeward_Swing_at_Dawn.png)
